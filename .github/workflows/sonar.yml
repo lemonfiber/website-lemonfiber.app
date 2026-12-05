@@ -27,7 +27,7 @@ jobs:
     permissions:
       contents: read
       pull-requests: write
-    uses: lemonfiber/spec/.github/workflows/sonar-gate.yml@12c94639aff95e223faac0ae8c800f2874d101d2 # v1.0.185
+    uses: lemonfiber/spec/.github/workflows/sonar-gate.yml@da0ccda7cc1eef01018b2ed1a24def27e7eed9ba # v1.0.186
     # The gate defaults the key to `<owner>_<repo>`, which every other project
     # in the org is called. This one is `lemonfiber_website` — the project was
     # made before the repository was renamed — so the default resolved to
